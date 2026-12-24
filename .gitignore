@@ -1,0 +1,35 @@
+
+# Environnement Python
+.venv/
+venv/
+env/
+
+# Dataset
+dataset/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Base de données locale
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration locale
+.env
+.streamlit/secrets.toml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.log
+.ipynb_checkpoints/
+
+# Modèles non utilisés
+best_mobilenet_model.keras
+best_model.keras
+plant_disease_model.keras
